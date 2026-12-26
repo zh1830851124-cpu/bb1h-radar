@@ -34,7 +34,8 @@ WEBHOOK_URL = os.environ.get("FEISHU_WEBHOOK", "").strip()
 PUSH_KEYWORD = "HBAR"       # 飞书安全关键词，不含则自动补前缀
 
 SYMBOLS = ["HBARUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT",
-           "ETHUSDT", "LINKUSDT", "AVAXUSDT", "SUIUSDT"]
+           "ETHUSDT", "LINKUSDT", "AVAXUSDT", "SUIUSDT",
+           "BNBUSDT", "LTCUSDT", "ADAUSDT"]
 PER_SYM = {
     "HBARUSDT": {"decimals": 5, "gate": "HBAR_USDT"},
     "SOLUSDT":  {"decimals": 3, "gate": "SOL_USDT"},
@@ -44,6 +45,9 @@ PER_SYM = {
     "LINKUSDT": {"decimals": 3, "gate": "LINK_USDT"},
     "AVAXUSDT": {"decimals": 3, "gate": "AVAX_USDT"},
     "SUIUSDT":  {"decimals": 4, "gate": "SUI_USDT"},
+    "BNBUSDT":  {"decimals": 2, "gate": "BNB_USDT"},
+    "LTCUSDT":  {"decimals": 2, "gate": "LTC_USDT"},
+    "ADAUSDT":  {"decimals": 4, "gate": "ADA_USDT"},
 }
 
 BJ = datetime.timezone(datetime.timedelta(hours=8))

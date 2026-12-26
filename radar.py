@@ -463,6 +463,9 @@ def replay(days):
 
 def main():
     args = sys.argv[1:]
+    if "--test-push" in args:
+        ok = push(f"[测试] 云端盯盘推送通道测试 {datetime.datetime.now(BJ).strftime('%m-%d %H:%M')}｜11币雷达在线，这是测试消息")
+        sys.exit(0 if ok else 1)
     if "--replay" in args:
         idx = args.index("--replay")
         days = int(args[idx + 1]) if idx + 1 < len(args) else 30

@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
+    inputs:
+      arg:
+        description: "传给 radar.py 的参数，如 --test-push 或留空"
+        required: false
+        default: ""
 
 concurrency:
   group: bb1h-radar
@@ -32,7 +37,8 @@ jobs:
       - name: scan
         env:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
-        run: python radar.py
+          RADAR_ARG: ${{ inputs.arg }}
+        run: python radar.py $RADAR_ARG
 
       - name: persist state
         run: |

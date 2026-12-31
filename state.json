@@ -25,10 +25,37 @@
    "bars": 2,
    "delay_min": 26,
    "src": "gate"
+  },
+  {
+   "id": "BB1H-BNBUSDT-1231153701",
+   "symbol": "BNBUSDT",
+   "label": "BNB",
+   "side": "做空",
+   "entry": 474.65,
+   "stop": 478.7,
+   "tp1": 468.57,
+   "dist": 4.05,
+   "dec": 2,
+   "touch_t": 1798689600,
+   "open_t": 1798696800,
+   "conf_t": 1798696800,
+   "open_label": "12-31 14:00",
+   "rsi": 78.7,
+   "status": "open",
+   "close_t": null,
+   "close_label": null,
+   "result": null,
+   "r": null,
+   "pct": null,
+   "exit": null,
+   "bars": null,
+   "delay_min": 36,
+   "src": "gate"
   }
  ],
  "seen": [
-  1798678800
+  1798678800,
+  1798689600
  ],
- "last_run": "2026-12-31 14:20:14"
+ "last_run": "2026-12-31 15:37:05"
 }

@@ -22,7 +22,7 @@
    "r": null,
    "pct": null,
    "exit": null,
-   "bars": null,
+   "bars": 1,
    "delay_min": 26,
    "src": "gate"
   }
@@ -30,5 +30,5 @@
  "seen": [
   1798678800
  ],
- "last_run": "2026-12-31 12:26:59"
+ "last_run": "2026-12-31 13:25:22"
 }
